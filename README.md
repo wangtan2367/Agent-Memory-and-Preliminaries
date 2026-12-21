@@ -1,4 +1,4 @@
-# Agent Memory Trace
+# Agent Memory Radar
 
 1. [Letta](https://www.letta.com/)
 2. [Zep](https://www.getzep.com/blog/)
@@ -26,3 +26,7 @@
 # OpenAI Dots
 
 1. [Flavio Copes](https://flaviocopes.com/openai-dots/)
+
+# Personal Blog
+1. [lilianweng](https://lilianweng.github.io/)
+
