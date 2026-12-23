@@ -19,3 +19,38 @@ OpenAI 和 Anthropic 官网有 6 项技术更新，官网标注的发布日期�
 - [How AI is changing AI research](https://www.anthropic.com/research/ai-changing-ai-research)：用内部数据分析 AI 如何改变研究分工：研究人员越来越多地管理 Agent，但没有任何研究领域完全自动化。
 - [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)：报告为期 14 天的试点：暂缓用新模型做能力研究，同时保留安全研究用途。
 - [Claude Opus 5.6 and Claude Sonnet 5.6](<https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?utm_source=chatgpt.com>)：官方发布页附系统卡，公开两款模型的基准测试及发布前的安全和对齐评估。
+
+## 2026-12-23
+
+### OpenAI 与 Anthropic 研究追踪
+
+OpenAI 和 Anthropic 官网有 4 项尚未汇报的技术更新。
+
+**OpenAI**
+- [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update/)（2026-12-22）：介绍研究任务安全审查如何落实到日常流程，并公开了一份前沿强化学习训练的脱敏安全论证报告。
+- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)（2026-12-21）：两篇预印本介绍 GPT-Ada 如何协助物理学家构建更简洁的宇宙加速膨胀模型，并探索粒子物理标准模型的实时格点模拟。
+
+**Anthropic**
+- [Will Claude discover dark matter? No, but it can help (a lot)](https://www.anthropic.com/research/will-claude-discover-dark-matter)（2026-12-22）：介绍 Claude 如何帮助研究人员开发仿真软件、优化轴子暗物质探测器设计，并反思科研 Agent 自主决策引发的问题。
+- [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)（2026-12-22）：公开开源软件安全扫描工具的初步评估结果，包括修复率、误报率、补丁质量和成本。
+
+### Agent Memory 网站追踪
+
+Agent Memory 追踪网站有 7 项更新。
+
+**Hindsight**
+- [Introducing Thoughts: proactive memory for AI agents](https://hindsight.ai/oss/blog/2026/12/22/thoughts)（2026-12-22）：推出主动记忆机制，在 Agent 执行任务时后台判断何时需要相关记忆；其 Claude Code 实验中，后续任务首次成功率由 15% 提升至 80%。
+- [What's new in the Hindsight Hermes plugin 2.1](https://hindsight.ai/oss/blog/2026/12/23/hermes-plugin-2-1)（2026-12-23）：Hermes 插件改用 Sessions 批量写入记忆，并支持主动记忆提醒；团队测试中记忆输入 token 降至原来的约五分之一。
+
+**LangChain**
+- [How to build a company coding agent](https://www.langchain.com/blog/how-to-build-a-company-coding-agent)（2026-12-22）：介绍用 LangSmith Managed Agents 构建团队共享的 Coding Agent，包括身份权限、审批、沙箱、定时任务与轨迹记录。
+
+**Patronus AI**
+- [Language Steering Through Weight Editing on Inkling 2 Mini and Qwen4-35B-A3B](https://www.patronus.ai/blog/language-steering-weight-editing)（2026-12-22）：比较无需重新训练的权重编辑对两种模型日语输出的影响，并检验对代码生成的影响。
+
+**AmpUp**
+- [Claude Code Was Counting Your Tokens Twice, So We Made Our Own Counter](https://www.ampup.ai/blog/claude-code-token-usage)（2026-12-22）：通过分析实际会话日志，发现 Claude Code 用量统计中存在重复计数，并介绍修正后的统计方法。
+- [Where $58,846 of Claude Code Usage Went](https://www.ampup.ai/blog/claude-code-wrapped)（2026-12-22）：分析一位创始人四周的 Claude Code 日志，发现主要 token 消耗来自反复读取历史对话，并估算按 API 标价计算的使用成本。
+
+**Hermes Agent**
+- [Hermes Agent v1.0.8+canary.20261222T064612Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8)（2026-12-22）：预发布版新增 Claude Opus 5.6、Sonnet 5.6 支持，并改进会话索引、上下文扫描缓存和技能管理。
