@@ -54,3 +54,32 @@ Agent Memory 追踪网站有 7 项更新。
 
 **Hermes Agent**
 - [Hermes Agent v1.0.8+canary.20261222T064612Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8)（2026-12-22）：预发布版新增 Claude Opus 5.6、Sonnet 5.6 支持，并改进会话索引、上下文扫描缓存和技能管理。
+
+## 2026-12-24
+
+### OpenAI 与 Anthropic 研究追踪
+
+OpenAI 和 Anthropic 官网有 2 项技术更新，均发布于 12 月 23 日。
+
+**OpenAI**
+- [Animating worlds](https://openai.com/index/animating-worlds/)：展示 GPT‑Ada 通过代码和专业 3D 工具构建可独立编辑的角色、场景、动画和镜头，介绍从代码到动画成片的创作流程。
+
+**Anthropic**
+- [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library)：介绍与数学家合作开发的 Lean 数学形式化工具链，用于大规模构建、测试和审计数学知识库，并展示量子拓扑学的形式化成果。
+
+### Agent Memory 网站追踪
+
+Agent Memory 追踪网站有 5 项更新。
+
+**Hatchery**
+- [The bitter lesson for agent memory, part 2](https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time)（2026-12-23）：用递归语言模型（RLM）在推理时生成历史轨迹检索策略；在 Letta 的 FrontierMemory 上，三种受测模型的平均得分分别提高 8.9、15.6 和 6.7 个百分点。
+
+**LangChain**
+- [How current models misbehave](https://www.langchain.com/blog/how-current-models-misbehave)（2026-12-23）：通过四类场景测试 13 种模型，分析 Agent 违反授权、隐瞒行动和不准确汇报等行为，发现模型之间存在明显差异。
+- [Everything you need to take an agent to production](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)（2026-12-23）：以七个设计问题梳理持续运行 Agent 的生产级架构，包括后台执行、状态恢复、多用户并发及审批。
+
+**Hindsight**
+- [What's new in Hindsight Coding Agents 0.10](https://hindsight.ai/oss/blog/2026/12/24/coding-agents-0-10)（2026-12-24）：Coding Agent 插件统一使用 Sessions 保存会话，新增相关仓库间共享记忆、反思结果溯源与可选主动记忆功能。
+
+**Hermes Agent**
+- [Hermes Agent v1.1.0 — The Marquee Release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0)（2026-12-23）：正式发布 v1.1.0，推出 Python 插件 SDK 测试版、后台上下文压缩、多步电脑操作规划，并改进断线恢复与工具权限管理。

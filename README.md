@@ -1,4 +1,37 @@
-# Agent Memory Group Radar
+# Preliminaries
+
+## Transformer
+
+[The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
+[Transformers, the tech behind LLMs | Deep Learning Chapter 5](https://www.youtube.com/watch?v=wjZofJX0v4M&t=2s)  
+[Attention in transformers, step-by-step | Deep Learning Chapter 6](https://www.youtube.com/watch?v=eMlx5fFNoYc)  
+[How might LLMs store facts | Deep Learning Chapter 7](https://www.youtube.com/watch?v=9-Jl0dxWQs8)  
+
+## Agent
+
+[Build an AI Agent From Scratch in Python: The Agentic Loop](https://realpython.com/agentic-loop/)  
+[AI Agent Memory in Python: A Primer](https://realpython.com/ai-agent-memory/)  
+[learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)  
+
+### OpenAI Agent tutorial
+
+[OpenAI API](https://developers.openai.com/api/docs)  
+[OpenAI Agent SDK](https://openai.github.io/openai-agents-python/)  
+[Build Hour: Agents SDK ](https://www.youtube.com/watch?v=tK32trvj_b4)  
+
+### Claude Agent tutorial
+
+[claude SDK](https://code.claude.com/docs/en/agent-sdk/overview)  
+[claude agent SDK official article](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)  
+[claude agent SDK personal blog](https://aiablog.medium.com/getting-started-with-anthropic-claude-agent-sdk-python-826a2216381d)  
+
+# Personal Blog
+
+[lilianweng BLOG](https://lilianweng.github.io/)  
+
+# Agent Memory
+
+## Group Website
 
 [Letta](https://www.letta.com/)  
 [Zep](https://www.getzep.com/blog/)  
@@ -24,11 +57,29 @@
 [Memorable](https://www.memorable.sh/)  
 
 
-# Recommended Article
+## Recommended Article from the group website
+
 [hindsight-The bitter lesson of the bitter lesson for agent memory](https://hindsight.ai/oss/blog/2026/12/07/bitter-lesson-of-the-bitter-lesson)⭐  
 [hatchery-The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)⭐  
 
-# OpenAI Dots
+## Benchmark
+### related benchmark
+[Frontiermemory](https://www.frontiermemory.com/blog/v1/)  
+[longmemeval-v2](https://xiaowu0162.github.io/longmemeval-v2/)  
+[DataAgentBench](https://github.com/ucbepic/DataAgentBench)  
+[dolphin](https://dolphinbench.ai/)  
+[MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](https://arxiv.org/pdf/2602.16313)  
+[AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications](https://arxiv.org/pdf/2602.22769)  
+[EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/pdf/2605.18421)  
+[MEMTRACK: Evaluating Long-Term Memory and State Tracking in Multi-Platform Dynamic Agent Environments](https://arxiv.org/pdf/2510.01353)  
+[MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories](https://arxiv.org/pdf/2610.27524)  
+[DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/pdf/2612.10884)  
+
+### classic benchmark
+[locomo](https://github.com/snap-research/locomo)  
+[LongMemEval](https://github.com/xiaowu0162/LongMemEval)  
+
+# Personal agent like OpenAI dot
 
 ## blog and awesome
 [Flavio Copes | A deep dive into OpenAI dots](https://flaviocopes.com/openai-dots/)  
@@ -41,30 +92,9 @@
 [Runtime-Independent Persistent Agents: Preserving Identity, Memory, and Code Across Models, Harnesses, and Servers](https://arxiv.org/pdf/2609.00546)  
 [Towards Identity-Preserving LLM Agents under Model Transition](https://arxiv.org/pdf/2611.10628)  
 
-# Personal Blog
-
-[lilianweng BLOG](https://lilianweng.github.io/)  
-
-# Transformer
-
-[The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
-[Transformers, the tech behind LLMs | Deep Learning Chapter 5](https://www.youtube.com/watch?v=wjZofJX0v4M&t=2s)  
-
-# Agent
-
-[Build an AI Agent From Scratch in Python: The Agentic Loop](https://realpython.com/agentic-loop/)  
-[learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)  
+# OpenAI and Anthoropic Ariticles
 
 ## OpenAI
-[OpenAI API](https://developers.openai.com/api/docs)  
-[OpenAI Agent SDK](https://openai.github.io/openai-agents-python/)  
-[Build Hour: Agents SDK ](https://www.youtube.com/watch?v=tK32trvj_b4)  
-## Claude
-[claude SDK](https://code.claude.com/docs/en/agent-sdk/overview)  
-[claude agent SDK official article](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)  
-[claude agent SDK personal blog](https://aiablog.medium.com/getting-started-with-anthropic-claude-agent-sdk-python-826a2216381d)  
-
-# OpenAI
 
 [2026-11-18 Inside the Codex Sandbox](https://openai.com/index/inside-the-codex-sandbox/)  
 [2026-08-19 Codex as a Platform: Build on the Open Agent Harness](https://developers.openai.com/blog/codex-as-a-platform)  
@@ -82,7 +112,7 @@
 [2025-01-23 Computer-Using Agent](https://openai.com/index/computer-using-agent/)  
 [2024-10-10 Orchestrating Agents: Routines and Handoffs](https://developers.openai.com/cookbook/examples/orchestrating_agents)  
 
-# Anthropic
+## Anthropic
 
 [2026-11-06 Components of Agent Memory](https://www.anthropic.com/research/components-of-agent-memory)⭐   
 [2026-04-10 Multi-Agent Coordination Patterns](https://claude.com/resources/articles/multi-agent-coordination-patterns)⭐  
@@ -104,21 +134,6 @@
 [2024-12-19 Building Effective Agents](https://www.anthropic.com/research/building-effective-agents)  
 
 
-# Benchmark
-# related benchmark
-[Frontiermemory](https://www.frontiermemory.com/blog/v1/)  
-[longmemeval-v2](https://xiaowu0162.github.io/longmemeval-v2/)  
-[DataAgentBench](https://github.com/ucbepic/DataAgentBench)  
-[dolphin](https://dolphinbench.ai/)  
-[MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](https://arxiv.org/pdf/2602.16313)  
-[AMA-Bench: Evaluating Long-Horizon Memory for Agentic Applications](https://arxiv.org/pdf/2602.22769)  
-[EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/pdf/2605.18421)  
-[MEMTRACK: Evaluating Long-Term Memory and State Tracking in Multi-Platform Dynamic Agent Environments](https://arxiv.org/pdf/2510.01353)  
-[MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories](https://arxiv.org/pdf/2610.27524)  
-[DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/pdf/2612.10884)  
 
-# classic benchmark
-[locomo](https://github.com/snap-research/locomo)  
-[LongMemEval](https://github.com/xiaowu0162/LongMemEval)  
 
 
