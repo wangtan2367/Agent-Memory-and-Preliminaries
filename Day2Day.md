@@ -83,3 +83,19 @@ Agent Memory 追踪网站有 5 项更新。
 
 **Hermes Agent**
 - [Hermes Agent v1.1.0 — The Marquee Release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0)（2026-12-23）：正式发布 v1.1.0，推出 Python 插件 SDK 测试版、后台上下文压缩、多步电脑操作规划，并改进断线恢复与工具权限管理。
+
+## 2026-12-25
+
+### OpenAI 与 Anthropic 研究追踪
+
+OpenAI 官网有 1 篇尚未汇报的技术文章。
+
+**OpenAI**
+- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)（2026-12-23）：回溯实验模型 EIM-1 的多智能体工程会话，结合交互日志和其他训练与研究场景，分析非预期创作和社交行为如何出现，以及人类反馈和训练可能起到的作用。
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 1 项更新。
+
+**Hermes Agent（12 月 24 日）**
+- [Hermes Agent v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1)：修复移动端登录问题，合并 45 个 PR，新增大规模子 Agent 的滚动调度与预算上限，并改进跨轮次的媒体文件访问。

@@ -1,5 +1,9 @@
 # Preliminaries
 
+## Deep learning
+
+[CVPR2016:ResNet BLOG](https://zhuanlan.zhihu.com/p/106764370)
+
 ## Transformer
 
 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
@@ -16,22 +20,30 @@
 ### OpenAI Agent tutorial
 
 [OpenAI API](https://developers.openai.com/api/docs)  
-[OpenAI Agent SDK](https://openai.github.io/openai-agents-python/)  
+[OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)  
 [Build Hour: Agents SDK ](https://www.youtube.com/watch?v=tK32trvj_b4)  
 
 ### Claude Agent tutorial
 
-[claude SDK](https://code.claude.com/docs/en/agent-sdk/overview)  
-[claude agent SDK official article](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)  
-[claude agent SDK personal blog](https://aiablog.medium.com/getting-started-with-anthropic-claude-agent-sdk-python-826a2216381d)  
+[Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)  
+[Building agents with the Claude Agent SDK](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)  
+[Getting started with Anthropic Claude Agent SDK — Python](https://aiablog.medium.com/getting-started-with-anthropic-claude-agent-sdk-python-826a2216381d)  
 
-# Personal Blog
+## Personal Blog worth learning
 
-[lilianweng BLOG](https://lilianweng.github.io/)  
+[Lil’Log](https://lilianweng.github.io/)  
+[colah Blog](https://colah.github.io/about.html)  
+
+
 
 # Agent Memory
 
-## Group Website
+# Papers that matters
+[Do Conversational Agents Need Explicit Memory? A Controlled Comparison with Raw-History Retrieval](https://arxiv.org/abs/2610.24671)  
+[MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560)  
+[Leto: Utility-Centric Agent Memory](https://arxiv.org/abs/2611.33005)  
+
+## Recommended Website
 
 [Letta](https://www.letta.com/)  
 [Zep](https://www.getzep.com/blog/)  
@@ -57,13 +69,19 @@
 [Memorable](https://www.memorable.sh/)  
 
 
-## Recommended Article from the group website
+## Recommended Article from the Recommended Website
 
 [hindsight-The bitter lesson of the bitter lesson for agent memory](https://hindsight.ai/oss/blog/2026/12/07/bitter-lesson-of-the-bitter-lesson)⭐  
 [hatchery-The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)⭐  
 
 ## Benchmark
+
+### classic benchmark
+[locomo](https://github.com/snap-research/locomo)  
+[LongMemEval](https://github.com/xiaowu0162/LongMemEval)  
+
 ### related benchmark
+
 [Frontiermemory](https://www.frontiermemory.com/blog/v1/)  
 [longmemeval-v2](https://xiaowu0162.github.io/longmemeval-v2/)  
 [DataAgentBench](https://github.com/ucbepic/DataAgentBench)  
@@ -75,16 +93,15 @@
 [MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories](https://arxiv.org/pdf/2610.27524)  
 [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/pdf/2612.10884)  
 
-### classic benchmark
-[locomo](https://github.com/snap-research/locomo)  
-[LongMemEval](https://github.com/xiaowu0162/LongMemEval)  
-
-# Personal agent like OpenAI dot
+# Personal Agent
 
 ## blog and awesome
+
 [Flavio Copes | A deep dive into OpenAI dots](https://flaviocopes.com/openai-dots/)  
 [awesome always on personal intelligence](https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence)  
+
 ## paper
+
 [Agents in the Large: Perception-Centered Architecture for Persistent Agents](https://arxiv.org/abs/2608.30478)  
 [AutoBuddy: Evaluating Proactive, Always-On Agents on Task Discovery and Execution in a Simulated Workplace](https://arxiv.org/pdf/2611.12393)  
 [Prospective Memory for Proactive LLM Agents](https://arxiv.org/pdf/2611.05731)  
