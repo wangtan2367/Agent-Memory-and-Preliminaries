@@ -99,3 +99,36 @@ Agent Memory 网站追踪：今天确认 1 项更新。
 
 **Hermes Agent（12 月 24 日）**
 - [Hermes Agent v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1)：修复移动端登录问题，合并 45 个 PR，新增大规模子 Agent 的滚动调度与预算上限，并改进跨轮次的媒体文件访问。
+## 2026-12-26
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 2 项更新。
+
+**EverMind（12 月 23 日）**
+- [LoCoMo vs LongMemEval vs BEAM: Which Benchmark Fits?](https://evermind.ai/blogs/locomo-vs-longmemeval-vs-beam)：比较三种记忆基准的历史长度、能力覆盖与评分方式，分析检索开销、标签修正和整段原始历史基线对实验结果的影响。
+
+**Hermes Agent（12 月 25 日）**
+- [Hermes Agent v1.1.1+canary.20261225T064627Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1)：预发布版本限制超长会话的直接读取范围，并增加一次会话记录读取作为回退机制。
+
+## 2026-12-27
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 2 项更新。
+
+**Hermes Agent（12 月 26 日，预发布版）**
+- [Hermes Agent v1.1.1+canary.20261226T064437Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1)：调整会话搜索，补充首次命中遗漏的后续提示；并支持把已完成任务设为定期执行。
+- [Hermes Agent v1.1.1+canary.20261226T205946Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1)：重构上下文压缩流程，新增消息行类型分类、截断规划与自动压缩触发控制，同时改进会话重连。
+
+## 2026-12-28
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 2 项更新。
+
+**Hindsight（12 月 28 日）**
+- [DeepSeek 1214, Glimmer 1.5 or NemoChonk? We tested all three as your agent’s memory](https://hindsight.ai/oss/blog/2026/12/28/deepseek-1214-glimmer-nemochonk-agent-memory)：比较三种模型的记忆写入、整理与回答能力。Hindsight 自有测试中，Glimmer 1.5 的记忆写入通过率为 97.6%，单独回答通过率为 64.7%，搭配独立决策模型后升至 94.1%。
+
+**Hermes Agent（12 月 27 日）**
+- [Hermes Agent v1.1.1+canary.20261227T064431Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1)：预发布版进一步整理上下文压缩过程，保留旧会话的读取恢复机制，并优化会话摘要的批量数据库查询。

@@ -1,49 +1,78 @@
-# Preliminaries
+# Table of Contents
 
+1. [Preliminaries](#preliminaries)
+   - [Deep Learning](#deep-learning)
+   - [Transformer](#transformer)
+   - [Agent](#agent)
+     - [OpenAI Agent Tutorial](#openai-agent-tutorial)
+     - [Claude Agent Tutorial](#claude-agent-tutorial)
+   - [Blogs Worth Reading](#blog-worth-reading)
+2. [Agent Memory](#agent-memory)
+   - [Papers That Matter](#papers-that-matters)
+   - [Recommended Websites](#recommended-website)
+   - [Recommended Articles](#recommended-article-from-the-recommended-website)
+   - [Benchmarks](#benchmark)
+     - [Classic Benchmarks](#classic-benchmark)
+     - [Related Benchmarks](#related-benchmark)
+3. [Persistent Agent](#persistent-agent)
+   - [Blogs and Resources](#blog-and-awesome)
+   - [Papers](#paper)
+4. [OpenAI and Anthropic Articles](#openai-and-anthropic-articles)
+   - [OpenAI](#openai)
+   - [Anthropic](#anthropic)
+
+<a name="preliminaries"></a>
+
+# Preliminaries1️⃣
+Background knowledge preparation  
 ## Deep learning
-
+An introduction to deep learning, from perceptrons to sequence models.  
+[Dive into Deep Learning by Mu Li and coauthors (Chinese edition)](https://zh-v2.d2l.ai/)  
 [CVPR2016:ResNet BLOG](https://zhuanlan.zhihu.com/p/106764370)
-
 ## Transformer
-
+An introduction to the Transformer architecture, which underpins large language models (LLMs).  
 [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)  
 [Transformers, the tech behind LLMs | Deep Learning Chapter 5](https://www.youtube.com/watch?v=wjZofJX0v4M&t=2s)  
 [Attention in transformers, step-by-step | Deep Learning Chapter 6](https://www.youtube.com/watch?v=eMlx5fFNoYc)  
 [How might LLMs store facts | Deep Learning Chapter 7](https://www.youtube.com/watch?v=9-Jl0dxWQs8)  
 
 ## Agent
-
+Build an agent from scratch. (Agent = LLM + Harness)  
 [Build an AI Agent From Scratch in Python: The Agentic Loop](https://realpython.com/agentic-loop/)  
 [AI Agent Memory in Python: A Primer](https://realpython.com/ai-agent-memory/)  
 [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)  
 
 ### OpenAI Agent tutorial
-
+Learn how to call the OpenAI API and build agents.  
 [OpenAI API](https://developers.openai.com/api/docs)  
 [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/)  
 [Build Hour: Agents SDK ](https://www.youtube.com/watch?v=tK32trvj_b4)  
 
 ### Claude Agent tutorial
-
+Build agents with Claude Code.  
 [Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)  
 [Building agents with the Claude Agent SDK](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk)  
 [Getting started with Anthropic Claude Agent SDK — Python](https://aiablog.medium.com/getting-started-with-anthropic-claude-agent-sdk-python-826a2216381d)  
 
-## Personal Blog worth learning
-
+## Blog worth Reading
+Technical blogs about AI  
 [Lil’Log](https://lilianweng.github.io/)  
 [colah Blog](https://colah.github.io/about.html)  
 
 
 
-# Agent Memory
+<a name="agent-memory"></a>
+
+# Agent Memory2️⃣
 
 # Papers that matters
+Key papers on agent memory - Continuously updated  
 [Do Conversational Agents Need Explicit Memory? A Controlled Comparison with Raw-History Retrieval](https://arxiv.org/abs/2610.24671)  
 [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560)  
 [Leto: Utility-Centric Agent Memory](https://arxiv.org/abs/2611.33005)  
 
 ## Recommended Website
+Research groups and organizations working on agent memory  
 
 [Letta](https://www.letta.com/)  
 [Zep](https://www.getzep.com/blog/)  
@@ -70,13 +99,14 @@
 
 
 ## Recommended Article from the Recommended Website
-
-[hindsight-The bitter lesson of the bitter lesson for agent memory](https://hindsight.ai/oss/blog/2026/12/07/bitter-lesson-of-the-bitter-lesson)⭐  
-[hatchery-The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)⭐  
+Selected articles from these research groups and organizations. This list is updated regularly.  
+[hindsight-The bitter lesson of the bitter lesson for agent memory](https://hindsight.ai/oss/blog/2026/12/07/bitter-lesson-of-the-bitter-lesson)  
+[hatchery-The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
 ## Benchmark
 
 ### classic benchmark
+
 [locomo](https://github.com/snap-research/locomo)  
 [LongMemEval](https://github.com/xiaowu0162/LongMemEval)  
 
@@ -93,15 +123,18 @@
 [MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories](https://arxiv.org/pdf/2610.27524)  
 [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/pdf/2612.10884)  
 
-# Personal Agent
+<a name="persistent-agent"></a>
 
-## blog and awesome
+# Persistent Agent3️⃣
+Research focus: persistent agents like OpenAI Dot  
 
+## Blog and Awesome
+Technical blogs and code repositories  
 [Flavio Copes | A deep dive into OpenAI dots](https://flaviocopes.com/openai-dots/)  
 [awesome always on personal intelligence](https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence)  
 
 ## paper
-
+Related research papers  
 [Agents in the Large: Perception-Centered Architecture for Persistent Agents](https://arxiv.org/abs/2608.30478)  
 [AutoBuddy: Evaluating Proactive, Always-On Agents on Task Discovery and Execution in a Simulated Workplace](https://arxiv.org/pdf/2611.12393)  
 [Prospective Memory for Proactive LLM Agents](https://arxiv.org/pdf/2611.05731)  
@@ -109,7 +142,10 @@
 [Runtime-Independent Persistent Agents: Preserving Identity, Memory, and Code Across Models, Harnesses, and Servers](https://arxiv.org/pdf/2609.00546)  
 [Towards Identity-Preserving LLM Agents under Model Transition](https://arxiv.org/pdf/2611.10628)  
 
-# OpenAI and Anthoropic Ariticles
+<a name="openai-and-anthropic-articles"></a>
+
+# OpenAI and Anthoropic Ariticle4️⃣
+Technical articles from two leading AI companies  
 
 ## OpenAI
 
