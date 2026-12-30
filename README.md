@@ -1,29 +1,30 @@
 # Table of Contents
 
-1. [Preliminaries](#preliminaries)
-   - [Deep Learning](#deep-learning)
-   - [Transformer](#transformer)
-   - [Agent](#agent)
-     - [OpenAI Agent Tutorial](#openai-agent-tutorial)
-     - [Claude Agent Tutorial](#claude-agent-tutorial)
-   - [Blogs Worth Reading](#blog-worth-reading)
-2. [Agent Memory](#agent-memory)
-   - [Papers That Matter](#papers-that-matters)
-   - [Recommended Websites](#recommended-website)
-   - [Recommended Articles](#recommended-article-from-the-recommended-website)
-   - [Benchmarks](#benchmark)
-     - [Classic Benchmarks](#classic-benchmark)
-     - [Related Benchmarks](#related-benchmark)
-3. [Persistent Agent](#persistent-agent)
-   - [Blogs and Resources](#blog-and-awesome)
-   - [Papers](#paper)
-4. [OpenAI and Anthropic Articles](#openai-and-anthropic-articles)
-   - [OpenAI](#openai)
-   - [Anthropic](#anthropic)
 
-<a name="preliminaries"></a>
+- [Table of Contents](#table-of-contents)
+- [Preliminaries](#preliminaries)
+  - [Deep learning](#deep-learning)
+  - [Transformer](#transformer)
+  - [Agent](#agent)
+    - [OpenAI Agent tutorial](#openai-agent-tutorial)
+    - [Claude Agent tutorial](#claude-agent-tutorial)
+  - [Blog worth Reading](#blog-worth-reading)
+- [Agent Memory](#agent-memory)
+- [Papers that matters](#papers-that-matters)
+  - [Recommended Website](#recommended-website)
+  - [Recommended Article from the Recommended Website](#recommended-article-from-the-recommended-website)
+  - [Benchmark](#benchmark)
+    - [classic benchmark](#classic-benchmark)
+    - [related benchmark](#related-benchmark)
+- [Persistent Agent](#persistent-agent)
+  - [Blog and Awesome](#blog-and-awesome)
+  - [paper](#paper)
+  - [Group](#group)
+- [OpenAI and Anthoropic Ariticle](#openai-and-anthoropic-ariticle)
+  - [OpenAI](#openai)
+  - [Anthropic](#anthropic)
 
-# Preliminaries1️⃣
+# Preliminaries
 Background knowledge preparation  
 ## Deep learning
 An introduction to deep learning, from perceptrons to sequence models.  
@@ -61,9 +62,9 @@ Technical blogs about AI
 
 
 
-<a name="agent-memory"></a>
 
-# Agent Memory2️⃣
+
+# Agent Memory
 
 # Papers that matters
 Key papers on agent memory - Continuously updated  
@@ -96,6 +97,7 @@ Research groups and organizations working on agent memory
 [Plastic Labs](https://plasticlabs.ai/blog/)  
 [Graphon Labs](https://graphon.ai/blog)  
 [Memorable](https://www.memorable.sh/)  
+[mem0](https://mem0.ai/blog)  
 
 
 ## Recommended Article from the Recommended Website
@@ -123,9 +125,9 @@ Selected articles from these research groups and organizations. This list is upd
 [MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories](https://arxiv.org/pdf/2610.27524)  
 [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/pdf/2612.10884)  
 
-<a name="persistent-agent"></a>
 
-# Persistent Agent3️⃣
+
+# Persistent Agent
 Research focus: persistent agents like OpenAI Dot  
 
 ## Blog and Awesome
@@ -142,12 +144,26 @@ Related research papers
 [Runtime-Independent Persistent Agents: Preserving Identity, Memory, and Code Across Models, Harnesses, and Servers](https://arxiv.org/pdf/2609.00546)  
 [Towards Identity-Preserving LLM Agents under Model Transition](https://arxiv.org/pdf/2611.10628)  
 
-<a name="openai-and-anthropic-articles"></a>
+## Group
 
-# OpenAI and Anthoropic Ariticle4️⃣
+[agno](https://www.agno.com/blog)  
+[openclaw](https://openclaw.ai/blog)  
+[mastra](https://mastra.ai/blog)  
+[bair.berkeley.edu](https://bair.berkeley.edu/blog/)  
+[manus](https://manus.im/zh-cn/blog)  
+[screenpipe](https://screenpipe.com/blog)  
+[neocognition](https://neocognition.io/research)  
+[lindy](https://www.lindy.ai/engineering)  
+
+
+
+
+# OpenAI and Anthoropic Ariticle
 Technical articles from two leading AI companies  
 
 ## OpenAI
+
+[developers.openai.com/blog](https://developers.openai.com/blog)  
 
 [2026-11-18 Inside the Codex Sandbox](https://openai.com/index/inside-the-codex-sandbox/)  
 [2026-08-19 Codex as a Platform: Build on the Open Agent Harness](https://developers.openai.com/blog/codex-as-a-platform)  
@@ -166,6 +182,8 @@ Technical articles from two leading AI companies
 [2024-10-10 Orchestrating Agents: Routines and Handoffs](https://developers.openai.com/cookbook/examples/orchestrating_agents)  
 
 ## Anthropic
+
+[anthropic.com/engineering](https://www.anthropic.com/engineering)  
 
 [2026-11-06 Components of Agent Memory](https://www.anthropic.com/research/components-of-agent-memory)⭐   
 [2026-04-10 Multi-Agent Coordination Patterns](https://claude.com/resources/articles/multi-agent-coordination-patterns)⭐  

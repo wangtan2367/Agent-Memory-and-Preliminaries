@@ -132,3 +132,32 @@ Agent Memory 网站追踪：今天确认 2 项更新。
 
 **Hermes Agent（12 月 27 日）**
 - [Hermes Agent v1.1.1+canary.20261227T064431Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1)：预发布版进一步整理上下文压缩过程，保留旧会话的读取恢复机制，并优化会话摘要的批量数据库查询。
+
+## 2026-12-29
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 2 项更新。
+
+**Hermes Agent（12 月 28 日）**
+- [Hermes Agent v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2)：正式版整合 v1.1.1 之后的 343 项合并 PR，新增待处理记忆变更的审核窗口，以及桌面端文件历史版本的预览、对比与恢复。
+- [Hermes Agent v1.1.2+canary.20261228T065539Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2)：后续预发布版在插件目录新增社区记忆提供器 Claude-Mem，并增加会话状态侧栏插件。
+
+## 2026-12-30
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 5 项更新。
+
+**Hindsight（12 月 29 日）**
+- [Introducing Flywheel: AI Teams That Own an Outcome and Learn From Their Own Work](https://hindsight.ai/blog/introducing-flywheel)：推出开源多 Agent 系统 Flywheel，以共享记忆记录尝试、结果和人工纠正，将目标设定、执行、衡量、实验复盘和计划调整组成持续学习循环。
+
+**MemTensor（12 月 28 日）**
+- [User Memory vs. Project Memory: How Cross-Session Memory Keeps Agents in Sync on Multi-Week Projects](https://memtensor.com/en/blogs/user-memory-vs-project-memory/)：区分个人偏好与共享项目决策，提出记忆数据结构和两阶段检索流程，让 Agent 在跨会话、CLI、浏览器和 IDE 工作时共享有效决策并保留权限边界。
+- [Choosing a Production AI Memory System for Teams: Five Options Compared on Write Governance and Decision Lineage](https://memtensor.com/en/blogs/team-ai-memory-write-governance-decision-lineage/)：比较 Mem0、MemOS、Zep、Letta 和 LangGraph + LangMem 的记忆写入权限、决策溯源及部署方式，并提出用于团队记忆的验证测试。
+
+**LangChain（12 月 29 日）**
+- [5 Questions Engineering Leaders Should Ask to Drive ROI](https://www.langchain.com/blog/engineering-leaders-roi)：介绍如何按任务类型、完成任务成本和合并 PR 成本分析 Coding Agent 的投入产出；内部数据显示约一半 Claude Code 支出未对应 PR，多数用于调查分析。
+
+**Hermes Agent（12 月 29 日）**
+- [Hermes Agent v1.1.2+canary.20261229T064713Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2)：预发布版为下一阶段的上下文压缩加入引擎角色配置和轮次状态；通过 ChatGPT 登录的 Codex 请求复用同一条 WebSocket 连接，仅发送新增内容。
