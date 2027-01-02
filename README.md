@@ -9,6 +9,7 @@
     - [OpenAI Agent tutorial](#openai-agent-tutorial)
     - [Claude Agent tutorial](#claude-agent-tutorial)
   - [Blog worth Reading](#blog-worth-reading)
+  - [NEWS](#news)
 - [Agent Memory](#agent-memory)
 - [Papers that matters](#papers-that-matters)
   - [Recommended Website](#recommended-website)
@@ -16,6 +17,7 @@
   - [Benchmark](#benchmark)
     - [classic benchmark](#classic-benchmark)
     - [related benchmark](#related-benchmark)
+    - [Others](#others)
 - [Persistent Agent](#persistent-agent)
   - [Blog and Awesome](#blog-and-awesome)
   - [paper](#paper)
@@ -60,6 +62,8 @@ Technical blogs about AI
 [Lil’Log](https://lilianweng.github.io/)  
 [colah Blog](https://colah.github.io/about.html)  
 
+## NEWS
+[theaiera](https://www.theaiera.top/)
 
 
 
@@ -125,7 +129,9 @@ Selected articles from these research groups and organizations. This list is upd
 [MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories](https://arxiv.org/pdf/2610.27524)  
 [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](https://arxiv.org/pdf/2612.10884)  
 
+### Others
 
+[ATIF](https://www.cnblogs.com/itech/p/23229285)
 
 # Persistent Agent
 Research focus: persistent agents like OpenAI Dot  
@@ -184,6 +190,7 @@ Technical articles from two leading AI companies
 ## Anthropic
 
 [anthropic.com/engineering](https://www.anthropic.com/engineering)  
+[code.claude.com/docs/en/best-practices](https://code.claude.com/docs/en/best-practices)
 
 [2026-11-06 Components of Agent Memory](https://www.anthropic.com/research/components-of-agent-memory)⭐   
 [2026-04-10 Multi-Agent Coordination Patterns](https://claude.com/resources/articles/multi-agent-coordination-patterns)⭐  

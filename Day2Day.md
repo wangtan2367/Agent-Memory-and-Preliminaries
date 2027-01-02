@@ -161,3 +161,74 @@ Agent Memory 网站追踪：今天确认 5 项更新。
 
 **Hermes Agent（12 月 29 日）**
 - [Hermes Agent v1.1.2+canary.20261229T064713Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2)：预发布版为下一阶段的上下文压缩加入引擎角色配置和轮次状态；通过 ChatGPT 登录的 Codex 请求复用同一条 WebSocket 连接，仅发送新增内容。
+
+## 2026-12-31
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 4 项更新。
+
+**Letta（12 月 29 日）**
+- [Studying Swarm Architectures](https://www.letta.com/blog/studying-swarm-architectures/)：对比共享消息板、中心调度和动态工作流三种多 Agent 架构，在 FrontierMemory v1.2 中评估从历史轨迹构建共享记忆；Gemini 4 Neon 配合动态工作流取得 66.7% 通过率，跨 Agent 直接协作在长任务中表现突出。
+
+**AmpUp（12 月 28 日）**
+- [What It Takes to Be Best in Search Among Memory Systems](https://www.ampup.ai/blog/journey-to-quality-search)：比较多种记忆系统的实体检索，分析同名、别名和工单 ID 的召回问题，提出原始轨迹检索、关键词与向量融合、精确标识符匹配和图谱扩展。
+
+**AmpUp（12 月 29 日）**
+- [Can Machines Write Jokes?](https://www.ampup.ai/blog/can-machines-write-jokes)：公开由 904 条人工评分笑话构成的幽默评测数据集及 AI Judge，研究模型评估和生成创意文本的局限。
+
+**Hermes Agent（12 月 30 日）**
+- [Hermes Agent v1.1.2+canary.20261230T064714Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2)：预发布版继续改进上下文压缩，加入类型化 Agent 配置和轮次状态控制，明确压缩失败结果；子 Agent 完成通知保留未完成退出的原因，桌面端可在新会话输入区选择或创建项目。
+
+## 2027-01-01
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 6 项更新。
+
+**EverMind（12 月 30 日）**
+- [How to Evaluate an AI Agent Memory System on Your Data](https://evermind.ai/blogs/how-to-evaluate-ai-agent-memory-system)：提供可运行的 Python 记忆评测示例，按时间回放会话，检查召回、更新、历史值、拒答、隔离与删除，并给出 EverOS 上 LoCoMo 的复现及检索方法控制实验流程。
+- [AWS AgentCore Memory vs Mem0 vs Zep vs EverOS: Enterprise Guide](https://evermind.ai/blogs/agentcore-memory-vs-mem0-vs-zep-enterprise)：比较 AWS AgentCore Memory、Google Cloud Memory Bank、Mem0、Zep 和 EverOS 的长期记忆生成、部署、数据驻留、保留策略及运行成本。
+- [Hindsight vs Mem0 vs EverOS: Open-Source Memory Compared](https://evermind.ai/blogs/hindsight-vs-mem0-vs-everos)：比较三种开源记忆系统的存储结构、检索与推理方式，强调在统一回答模型、证据预算与评分规则下进行公平对比。
+- [Access Control for Shared Agent Memory: Who Can Read and Write?](https://evermind.ai/blogs/access-control-for-shared-agent-memory)：以共享 Agent Memory 为例，介绍如何隔离用户与 Agent 记忆，分离读写、审批与删除权限，并在检索前完成授权检查。
+
+**AmpUp（12 月 30 日）**
+- [Outdated Facts Are Not a Cleanup Problem](https://www.ampup.ai/blog/outdated-facts-are-not-a-cleanup-problem)：分析写入时覆盖过时事实的缺陷，主张保留带时间和来源的原始轨迹、生成可重建笔记，并在查询时结合时间与证据判断冲突和事实有效性。
+
+**Hermes Agent（12 月 31 日）**
+- [Hermes Agent v1.1.2+canary.20261231T064742Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2)：新增类型化轮次轨迹记录 TurnTraceFact 和可选观察回调，记录已完成轮次，默认不开启且回调失败不影响轮次；记忆审查支持从短对话保存事实、基于证据学习并查看学习时间。
+
+### Persistent Agent
+
+Persistent Agent 网站追踪：今天确认 4 项更新。
+
+**Agno（12 月 31 日）**
+- [v3.3.7](https://github.com/agno-agi/agno/releases/tag/v3.3.7)：新增网站知识库导入与按页刷新、异步工具进度事件、MCP 任务状态以及可持续使用备用模型的机制，完善长时间运行的 Agent 和工作流。
+
+**OpenClaw（12 月 31 日）**
+- [openclaw 2026.12.25](https://github.com/openclaw/openclaw/releases/tag/v2026.12.25)：正式版改善 Gateway 重启后的回复恢复、会话事件持久化、长期任务的记忆写入、定时任务重试与防重复执行，并保留子 Agent 的执行结果。
+
+**Mastra（12 月 30 日）**
+- [December 2026 security incidents on Mastra Platform](https://mastra.ai/blog/december-2026-security-incidents-mastra-platform)：披露两起 Agent 平台安全事件及修复措施，包括按客户独立密钥加密存储凭据、默认启用服务器认证和持续威胁监测。
+
+**Screenpipe（12 月 31 日）**
+- [Screenpipe App v2.7.230](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.230)：合入 Desktop 3.0 改动，支持会议转录按说话人或短语检索并跳转至对应屏幕记录，同时改善数据保留检查、SQLite 清理和屏幕捕获恢复。
+
+## 2027-01-02
+
+### Persistent Agent
+
+Persistent Agent 网站追踪：今天确认 3 项更新。
+
+**OpenClaw（1 月 1 日）**
+- [openclaw 2026.12.26](https://github.com/openclaw/openclaw/releases/tag/v2026.12.26)：正式版保留会话重置前的设置，改进跨运行模式及重启后的消息和附件恢复；上下文压缩保留工具调用与结果的对应关系，避免到期定时任务被长轮次阻塞。
+- [openclaw 2027.1.1-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1)：测试版支持网络中断后继续模型请求、离线排队发送消息、重启后保留消息队列；实验性轨迹存储 V2 让分支会话共享原始历史而不用复制，并增强归档会话搜索与自动化生命周期管理。
+- [openclaw 2026.12.27](https://github.com/openclaw/openclaw/releases/tag/v2026.12.27)：正式版改进 Gateway 会话创建与配置重载稳定性，避免清理仍需后续交互的子会话；按小模型上下文窗口限制传入历史，改善长会话索引并支持原生 Codex 检索同一 Agent 的私有历史。
+
+### Agent Memory 网站追踪
+
+Agent Memory 网站追踪：今天确认 2 项更新。
+
+**Hermes Agent（1 月 1 日）**
+- [Hermes Agent v1.1.2+canary.20270101T064715Z](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2)：预发布版在上下文溢出时可复用符合窗口限制的预生成摘要并保留较新的消息；短对话中可先筛查用户消息再决定是否运行技能复盘，不影响到期的独立记忆复盘。
+- [Hermes Agent v1.1.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.3)：正式版整合 v1.1.2 以来 1,691 个 PR；新增预配置 Agent 市场，每个实例拥有独立会话与设置，支持自然语言创建定时任务，改进任务收件箱与 Library 的收藏、集合、保存搜索。
